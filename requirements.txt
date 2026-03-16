@@ -1,0 +1,8 @@
+certifi==2026.2.25
+charset-normalizer==3.4.6
+fake-useragent==2.2.0
+idna==3.11
+pypandoc==1.17
+requests==2.32.5
+tqdm==4.67.3
+urllib3==2.6.3
